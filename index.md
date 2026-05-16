@@ -19,7 +19,7 @@ description: Mainframe RACF security analysis and attack path visualization for 
         </div>
       </div>
       <div class="hero-image">
-        <img src="/assets/images/raccoon-hero.png" alt="RACFHound mascot — a raccoon detective examining a graph">
+        <img src="/assets/images/RACFHound01.png" alt="RACFHound mascot — a raccoon detective examining a graph">
       </div>
     </div>
   </div>

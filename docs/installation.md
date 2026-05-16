@@ -6,7 +6,7 @@ permalink: /docs/installation/
 ---
 
 <div class="doc-illustration">
-  <img src="/assets/images/raccoon-prone.png" alt="RACFHound mascot examining credentials and a lock">
+  <img src="/assets/images/RACFHound04.png" alt="RACFHound mascot examining credentials and a lock">
 </div>
 
 ## Requirements

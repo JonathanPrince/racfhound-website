@@ -6,7 +6,7 @@ permalink: /docs/bloodhound/
 ---
 
 <div class="doc-illustration">
-  <img src="/assets/images/raccoon-crawl.png" alt="RACFHound mascot tracing an attack path through a graph">
+  <img src="/assets/images/RACFHound02.png" alt="RACFHound mascot tracing an attack path through a graph">
 </div>
 
 ## How it works
