@@ -1,0 +1,38 @@
+$ORIGIN racfhound.com.
+$TTL 86400
+
+; SOA
+@        IN    SOA    hydrogen.ns.hetzner.com. dns.hetzner.com. 2026051601 86400 10800 3600000 3600
+
+; NS Records
+@        IN    NS    helium.ns.hetzner.de.
+@        IN    NS    hydrogen.ns.hetzner.com.
+@        IN    NS    oxygen.ns.hetzner.com.
+
+; ---------------------------------------------------------------
+; GitHub Pages — apex domain (A + AAAA)
+; ---------------------------------------------------------------
+@        IN    A     185.199.108.153
+@        IN    A     185.199.109.153
+@        IN    A     185.199.110.153
+@        IN    A     185.199.111.153
+
+@        IN    AAAA  2606:50c0:8000::153
+@        IN    AAAA  2606:50c0:8001::153
+@        IN    AAAA  2606:50c0:8002::153
+@        IN    AAAA  2606:50c0:8003::153
+
+; www redirect → GitHub Pages (GitHub handles the redirect to apex)
+www      IN    CNAME JonathanPrince.github.io.
+
+; ---------------------------------------------------------------
+; Email — uncomment and update for your mail provider
+; ---------------------------------------------------------------
+; @      IN    MX    10 mail.example.com.
+; @      IN    TXT   "v=spf1 include:_spf.example.com ~all"
+; _dmarc IN    TXT   "v=DMARC1; p=none; rua=mailto:hostmaster@racfhound.com"
+
+; ---------------------------------------------------------------
+; GitHub Pages domain verification (add after GitHub provides the token)
+; ---------------------------------------------------------------
+; _github-pages-challenge-JonathanPrince IN TXT "<token-from-github>"
