@@ -5,6 +5,10 @@ description: How to install RACFHound
 permalink: /docs/installation/
 ---
 
+<div class="doc-illustration">
+  <img src="/assets/images/raccoon-prone.png" alt="RACFHound mascot examining credentials and a lock">
+</div>
+
 ## Requirements
 
 - Python 3.9+
@@ -22,7 +26,7 @@ This installs the `racfhound` CLI and pulls in `mfpandas` and `mfpandas-racfhoun
 ## Install from source
 
 ```bash
-git clone https://github.com/yourusername/racfhound
+git clone https://github.com/JonathanPrince/racfhound
 cd racfhound
 pip install -e .
 ```
@@ -30,7 +34,7 @@ pip install -e .
 To also install the transformation library from source:
 
 ```bash
-git clone https://github.com/yourusername/mfpandas-racfhound
+git clone https://github.com/JonathanPrince/mfpandas-racfhound
 cd mfpandas-racfhound
 pip install -e .
 ```

@@ -6,14 +6,21 @@ description: Mainframe RACF security analysis and attack path visualization for 
 
 <section class="hero">
   <div class="container">
-    <p class="hero-eyebrow">Mainframe Security Analysis</p>
-    <h1>RACF<span>hound</span></h1>
-    <p class="hero-desc">
-      Parse RACF database unloads, model the access control graph, and visualize attack paths in BloodHound.
-    </p>
-    <div class="btn-group">
-      <a href="/docs/" class="btn btn-primary">Get Started</a>
-      <a href="https://github.com/yourusername/racfhound" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">Mainframe Security Analysis</p>
+        <h1>RACF<span>hound</span></h1>
+        <p class="hero-desc">
+          Parse RACF database unloads, model the access control graph, and visualize attack paths in BloodHound.
+        </p>
+        <div class="btn-group">
+          <a href="/docs/" class="btn btn-primary">Get Started</a>
+          <a href="https://github.com/JonathanPrince/racfhound" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="/assets/images/raccoon-hero.png" alt="RACFHound mascot — a raccoon detective examining a graph">
+      </div>
     </div>
   </div>
 </section>

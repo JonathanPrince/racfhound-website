@@ -5,6 +5,10 @@ description: Using RACFHound with BloodHound for attack path analysis
 permalink: /docs/bloodhound/
 ---
 
+<div class="doc-illustration">
+  <img src="/assets/images/raccoon-crawl.png" alt="RACFHound mascot tracing an attack path through a graph">
+</div>
+
 ## How it works
 
 RACFHound uploads the RACF graph to BloodHound via the **OpenGraph API**. Once ingested, you can run Cypher queries and visualize attack paths in the BloodHound UI exactly as you would for Active Directory or Azure.

@@ -1,6 +1,6 @@
 # racfhound-website
 
-GitHub Pages site for [RACFHound](https://github.com/yourusername/racfhound).
+GitHub Pages site for [RACFHound](https://github.com/JonathanPrince/racfhound).
 
 Built with Jekyll. GitHub Pages builds it automatically on push — no CI workflow needed.
 

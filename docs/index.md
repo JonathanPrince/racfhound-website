@@ -5,6 +5,10 @@ description: RACFHound documentation overview
 permalink: /docs/
 ---
 
+<div class="doc-illustration">
+  <img src="/assets/images/raccoon-tools.png" alt="RACFHound mascot investigating a node graph">
+</div>
+
 RACFHound is an end-to-end toolchain for mainframe RACF security analysis. It parses RACF database unloads, builds an access control graph, and exports it to BloodHound for attack path analysis.
 
 ## Architecture

@@ -20,7 +20,7 @@ nav:
   - title: Documentation
     url: /docs/
   - title: GitHub
-    url: https://github.com/yourusername/racfhound
+    url: https://github.com/JonathanPrince/racfhound
     external: true
 
 # Exclude from build
