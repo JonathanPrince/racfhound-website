@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<div class="page-wrapper">
+  <aside class="docs-sidebar">
+    <nav>
+      <strong>Documentation</strong>
+      <ul>
+        <li><a href="{{ '/docs/' | relative_url }}">Overview</a></li>
+        <li><a href="{{ '/docs/installation/' | relative_url }}">Installation</a></li>
+        <li><a href="{{ '/docs/usage/' | relative_url }}">Usage</a></li>
+        <li><a href="{{ '/docs/bloodhound/' | relative_url }}">BloodHound Integration</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <article class="page-content">
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+  </article>
+</div>
